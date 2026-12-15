@@ -36,6 +36,8 @@ const vehicleSchema = z.object({
         src: z.string(),
         alt: z.string(),
         view: z.enum(["exterior", "interior"]),
+        focus: z.string().optional(),
+        fit: z.enum(["cover", "contain-blur"]).optional(),
       })
     )
     .default([]),

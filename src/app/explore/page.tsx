@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowRight, MapPin } from "lucide-react";
 import { getExploreAttractions } from "@/lib/data";
+import { SmartImage } from "@/components/SmartImage";
 
 export const metadata: Metadata = {
   title: "Explore Visakhapatnam & Araku Valley Attractions",
@@ -46,15 +46,13 @@ export default function ExplorePage() {
               key={item.slug}
               className="flex flex-col overflow-hidden rounded-3xl border border-border bg-surface shadow-sm"
             >
-              <div className="relative aspect-[16/10] w-full bg-navy/5">
-                <Image
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-navy/10">
+                <SmartImage
                   src={item.image}
                   alt={item.name}
-                  fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover"
                 />
-                <span className="absolute left-3 top-3 rounded-full bg-navy/85 px-2.5 py-1 text-[11px] font-semibold text-white">
+                <span className="absolute left-3 top-3 z-10 rounded-full bg-navy/85 px-2.5 py-1 text-[11px] font-semibold text-white">
                   {item.highlightTag}
                 </span>
               </div>
@@ -107,15 +105,13 @@ export default function ExplorePage() {
               key={item.slug}
               className="flex flex-col overflow-hidden rounded-3xl border border-border bg-surface shadow-sm"
             >
-              <div className="relative aspect-[16/10] w-full bg-navy/5">
-                <Image
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-navy/10">
+                <SmartImage
                   src={item.image}
                   alt={item.name}
-                  fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover"
                 />
-                <span className="absolute left-3 top-3 rounded-full bg-araku px-2.5 py-1 text-[11px] font-semibold text-white">
+                <span className="absolute left-3 top-3 z-10 rounded-full bg-araku px-2.5 py-1 text-[11px] font-semibold text-white">
                   {item.highlightTag}
                 </span>
               </div>

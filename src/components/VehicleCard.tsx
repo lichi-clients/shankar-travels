@@ -1,23 +1,28 @@
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowRight, Snowflake, Users } from "lucide-react";
 import type { Vehicle } from "@/types/travel";
+import { SmartImage } from "@/components/SmartImage";
 
 export function VehicleCard({ vehicle }: { vehicle: Vehicle }) {
+  const primaryOverride = vehicle.images?.find(
+    (img) => img.src === vehicle.primaryImage
+  );
+
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
       <Link
         href={`/fleet/${vehicle.slug}`}
-        className="relative aspect-[16/10] w-full overflow-hidden bg-navy/5"
+        className="relative aspect-[4/3] w-full overflow-hidden bg-navy/10"
       >
-        <Image
+        <SmartImage
           src={vehicle.primaryImage}
           alt={vehicle.name}
-          fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover object-center transition duration-500 group-hover:scale-[1.03]"
+          focus={primaryOverride?.focus}
+          fit={primaryOverride?.fit}
+          className="transition duration-500 group-hover:scale-[1.03]"
         />
-        <span className="absolute left-3 top-3 rounded-full bg-navy/85 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+        <span className="absolute left-3 top-3 z-10 rounded-full bg-navy/85 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">
           {vehicle.categoryLabel}
         </span>
       </Link>

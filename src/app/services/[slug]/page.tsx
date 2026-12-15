@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { notFound } from "next/navigation";
+import { SmartImage } from "@/components/SmartImage";
 import {
   ArrowLeft,
   CalendarCheck,
@@ -69,14 +69,12 @@ export default async function ServiceDetailPage({
 
       <div className="mt-6 grid gap-8 lg:grid-cols-12">
         <div className="lg:col-span-7">
-          <div className="relative aspect-[16/10] overflow-hidden rounded-3xl border border-border bg-navy/5">
-            <Image
+          <div className="relative aspect-[4/3] md:aspect-[16/10] overflow-hidden rounded-3xl border border-border bg-navy/10">
+            <SmartImage
               src={service.image}
               alt={service.title}
-              fill
               priority
               sizes="(max-width: 1024px) 100vw, 660px"
-              className="object-cover"
             />
           </div>
         </div>

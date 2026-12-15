@@ -36,7 +36,13 @@ export interface VehicleRow {
   price_on_request: boolean;
   description: string;
   primary_image: string;
-  images: { src: string; alt: string; view: "exterior" | "interior" }[];
+  images: {
+    src: string;
+    alt: string;
+    view: "exterior" | "interior";
+    focus?: string;
+    fit?: "cover" | "contain-blur";
+  }[];
   admin_note: string | null;
   sort_order: number;
   is_published: boolean;
@@ -74,8 +80,15 @@ export function VehiclesClient({
   const [adminNote, setAdminNote] = useState("");
   const [primaryImage, setPrimaryImage] = useState("");
   const [images, setImages] = useState<
-    { src: string; alt: string; view: "exterior" | "interior" }[]
+    {
+      src: string;
+      alt: string;
+      view: "exterior" | "interior";
+      focus?: string;
+      fit?: "cover" | "contain-blur";
+    }[]
   >([]);
+  const [uploadFocus, setUploadFocus] = useState("50% 60%");
   const [isPublished, setIsPublished] = useState(true);
 
   const [uploading, setUploading] = useState(false);
@@ -143,8 +156,24 @@ export function VehiclesClient({
     const files = Array.from(e.target.files || []);
     if (files.length === 0) return;
     setUploading(true);
-    const uploaded: { src: string; alt: string; view: "exterior" | "interior" }[] = [];
+    const uploaded: {
+      src: string;
+      alt: string;
+      view: "exterior" | "interior";
+      focus: string;
+      fit: "cover" | "contain-blur";
+    }[] = [];
     for (const file of files) {
+      // Detect natural orientation in browser so portrait uploads default to contain-blur
+      const dims = await new Promise<{ w: number; h: number }>((resolve) => {
+        const img = new window.Image();
+        img.onload = () => {
+          resolve({ w: img.naturalWidth, h: img.naturalHeight });
+          URL.revokeObjectURL(img.src);
+        };
+        img.onerror = () => resolve({ w: 1200, h: 800 });
+        img.src = URL.createObjectURL(file);
+      });
       const res = await uploadMediaFile(file, "vehicles");
       if (res.error) {
         showToast(res.error, "error");
@@ -153,6 +182,8 @@ export function VehiclesClient({
           src: res.url,
           alt: `${name || "Vehicle"} photo`,
           view: "exterior",
+          focus: uploadFocus,
+          fit: dims.h > dims.w ? "contain-blur" : "cover",
         });
       }
     }
@@ -603,18 +634,31 @@ export function VehiclesClient({
                   <span className="text-xs font-bold uppercase tracking-wider text-navy">
                     Vehicle Photos ({images.length})
                   </span>
-                  <label className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-xl bg-navy px-3 py-1.5 text-xs font-semibold text-white hover:bg-navy-deep">
-                    <Upload className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>{uploading ? "Uploading..." : "Upload Photos"}</span>
-                    <input
-                      type="file"
-                      multiple
-                      accept="image/*"
-                      disabled={uploading}
-                      onChange={handleMultiUpload}
-                      className="hidden"
-                    />
-                  </label>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <select
+                      aria-label="Default upload focus"
+                      value={uploadFocus}
+                      onChange={(e) => setUploadFocus(e.target.value)}
+                      className="min-h-[38px] rounded-xl border border-border bg-surface px-2.5 text-xs font-medium"
+                    >
+                      <option value="50% 60%">Focus: Default</option>
+                      <option value="50% 25%">Focus: Top</option>
+                      <option value="50% 50%">Focus: Center</option>
+                      <option value="50% 75%">Focus: Bottom</option>
+                    </select>
+                    <label className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-xl bg-navy px-3 py-1.5 text-xs font-semibold text-white hover:bg-navy-deep">
+                      <Upload className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>{uploading ? "Uploading..." : "Upload Photos"}</span>
+                      <input
+                        type="file"
+                        multiple
+                        accept="image/*"
+                        disabled={uploading}
+                        onChange={handleMultiUpload}
+                        className="hidden"
+                      />
+                    </label>
+                  </div>
                 </div>
 
                 <div className="mt-3">
@@ -630,23 +674,29 @@ export function VehiclesClient({
                 </div>
 
                 {images.length > 0 && (
-                  <div className="mt-3 grid grid-cols-3 gap-2">
+                  <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
                     {images.map((img, i) => (
                       <div
                         key={`${img.src}-${i}`}
                         className="rounded-xl border border-border bg-surface p-1.5"
                       >
-                        <div className="relative aspect-video overflow-hidden rounded-lg">
+                        <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-navy/10">
                           <Image
                             src={img.src}
                             alt={img.alt}
                             fill
-                            sizes="120px"
-                            className="object-cover"
+                            sizes="140px"
+                            className={
+                              img.fit === "contain-blur"
+                                ? "object-contain"
+                                : "object-cover"
+                            }
+                            style={{ objectPosition: img.focus || "50% 60%" }}
                           />
                         </div>
-                        <div className="mt-1.5 flex items-center justify-between gap-1">
+                        <div className="mt-1.5 grid grid-cols-2 gap-1">
                           <select
+                            aria-label="Image view"
                             value={img.view}
                             onChange={(e) =>
                               setImages((prev) =>
@@ -662,10 +712,53 @@ export function VehiclesClient({
                                 )
                               )
                             }
-                            className="rounded border border-border text-[10px]"
+                            className="rounded border border-border px-1 text-[10px]"
                           >
                             <option value="exterior">Exterior</option>
                             <option value="interior">Interior</option>
+                          </select>
+                          <select
+                            aria-label="Image focus"
+                            value={img.focus || "50% 60%"}
+                            onChange={(e) =>
+                              setImages((prev) =>
+                                prev.map((it, idx) =>
+                                  idx === i
+                                    ? { ...it, focus: e.target.value }
+                                    : it
+                                )
+                              )
+                            }
+                            className="rounded border border-border px-1 text-[10px]"
+                          >
+                            <option value="50% 60%">Default</option>
+                            <option value="50% 25%">Top</option>
+                            <option value="50% 50%">Center</option>
+                            <option value="50% 75%">Bottom</option>
+                          </select>
+                        </div>
+                        <div className="mt-1 flex items-center justify-between gap-1">
+                          <select
+                            aria-label="Image fit"
+                            value={img.fit || "cover"}
+                            onChange={(e) =>
+                              setImages((prev) =>
+                                prev.map((it, idx) =>
+                                  idx === i
+                                    ? {
+                                        ...it,
+                                        fit: e.target.value as
+                                          | "cover"
+                                          | "contain-blur",
+                                      }
+                                    : it
+                                )
+                              )
+                            }
+                            className="rounded border border-border px-1 text-[10px]"
+                          >
+                            <option value="cover">Cover</option>
+                            <option value="contain-blur">Contain+Blur</option>
                           </select>
                           <button
                             type="button"

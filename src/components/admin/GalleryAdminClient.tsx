@@ -19,6 +19,8 @@ export interface GalleryRow {
   orientation: "landscape" | "portrait" | "square";
   width: number;
   height: number;
+  focus?: string;
+  fit?: "cover" | "contain-blur";
   poster: string | null;
   exclude_from_gallery: boolean;
   needs_review: boolean;
@@ -51,6 +53,7 @@ export function GalleryAdminClient({
   const [newViewType, setNewViewType] = useState<"exterior" | "interior">(
     "exterior"
   );
+  const [newFocus, setNewFocus] = useState("50% 60%");
   const [uploading, setUploading] = useState(false);
 
   const [deleteTarget, setDeleteTarget] = useState<GalleryRow | null>(null);
@@ -75,12 +78,28 @@ export function GalleryAdminClient({
     }
 
     setUploading(true);
+    let dims = { w: 1200, h: 800 };
+    if (newMediaType === "photo") {
+      dims = await new Promise<{ w: number; h: number }>((resolve) => {
+        const img = new window.Image();
+        img.onload = () => {
+          resolve({ w: img.naturalWidth, h: img.naturalHeight });
+          URL.revokeObjectURL(img.src);
+        };
+        img.onerror = () => resolve({ w: 1200, h: 800 });
+        img.src = URL.createObjectURL(file);
+      });
+    }
+
     const res = await uploadMediaFile(file, "gallery");
     if (res.error) {
       setUploading(false);
       showToast(res.error, "error");
       return;
     }
+
+    const orientation =
+      dims.w > dims.h ? "landscape" : dims.w < dims.h ? "portrait" : "square";
 
     const saveRes = await fetch("/api/admin/gallery", {
       method: "POST",
@@ -92,9 +111,11 @@ export function GalleryAdminClient({
         media_type: newMediaType,
         category: newCategory,
         view_type: newMediaType === "video" ? "video" : newViewType,
-        orientation: "landscape",
-        width: 1200,
-        height: 800,
+        orientation,
+        width: dims.w,
+        height: dims.h,
+        focus: newFocus,
+        fit: orientation === "portrait" ? "contain-blur" : "cover",
         poster: newMediaType === "video" ? "/media/photos/bus-blue-night-side-02.webp" : null,
         is_published: true,
         exclude_from_gallery: false,
@@ -150,6 +171,21 @@ export function GalleryAdminClient({
     }
     setItems((prev) => prev.map((i) => (i.id === item.id ? json.item : i)));
     showToast("Title updated.");
+  };
+
+  const handleFocusUpdate = async (item: GalleryRow, focus: string) => {
+    const res = await fetch("/api/admin/gallery", {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id: item.id, focus }),
+    });
+    const json = await res.json();
+    if (!res.ok || !json.ok) {
+      showToast(json.error || "Failed to update focus", "error");
+      return;
+    }
+    setItems((prev) => prev.map((i) => (i.id === item.id ? json.item : i)));
+    showToast("Photo focus updated.");
   };
 
   const handleDelete = async () => {
@@ -230,16 +266,29 @@ export function GalleryAdminClient({
           </div>
           <div className="flex flex-wrap items-center gap-3">
             {newMediaType === "photo" && (
-              <select
-                value={newViewType}
-                onChange={(e) =>
-                  setNewViewType(e.target.value as "exterior" | "interior")
-                }
-                className="min-h-[40px] rounded-xl border border-border bg-cream/60 px-3 text-xs"
-              >
-                <option value="exterior">Exterior View</option>
-                <option value="interior">Interior View</option>
-              </select>
+              <>
+                <select
+                  value={newViewType}
+                  onChange={(e) =>
+                    setNewViewType(e.target.value as "exterior" | "interior")
+                  }
+                  className="min-h-[40px] rounded-xl border border-border bg-cream/60 px-3 text-xs"
+                >
+                  <option value="exterior">Exterior View</option>
+                  <option value="interior">Interior View</option>
+                </select>
+                <select
+                  aria-label="Focus position"
+                  value={newFocus}
+                  onChange={(e) => setNewFocus(e.target.value)}
+                  className="min-h-[40px] rounded-xl border border-border bg-cream/60 px-3 text-xs"
+                >
+                  <option value="50% 60%">Focus: Default</option>
+                  <option value="50% 25%">Focus: Top</option>
+                  <option value="50% 50%">Focus: Center</option>
+                  <option value="50% 75%">Focus: Bottom</option>
+                </select>
+              </>
             )}
             <label className="inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl bg-navy px-4 text-xs font-semibold text-white">
               <Upload className="h-4 w-4" aria-hidden="true" />
@@ -347,6 +396,20 @@ export function GalleryAdminClient({
                   <span>{item.category}</span>
                   <span className="capitalize">{item.view_type}</span>
                 </div>
+                {item.media_type === "photo" && (
+                  <select
+                    aria-label="Photo focus"
+                    value={item.focus || "50% 60%"}
+                    onChange={(e) => handleFocusUpdate(item, e.target.value)}
+                    className="w-full rounded-lg border border-border bg-cream/50 px-2 py-1 text-[11px] text-navy"
+                  >
+                    <option value="50% 60%">Focus: Default</option>
+                    <option value="50% 25%">Focus: Top</option>
+                    <option value="50% 50%">Focus: Center</option>
+                    <option value="50% 75%">Focus: Bottom</option>
+                    <option value="50% 78%">Focus: Lower (Sky-heavy)</option>
+                  </select>
+                )}
                 {item.review_note && (
                   <p className="rounded bg-amber-50 p-1.5 text-[11px] text-amber-900">
                     {item.review_note}

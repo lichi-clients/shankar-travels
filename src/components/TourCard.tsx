@@ -1,24 +1,23 @@
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowRight, CheckCircle2, MapPin } from "lucide-react";
 import type { TourPackage } from "@/types/travel";
 import { formatInr } from "@/lib/whatsapp";
+import { SmartImage } from "@/components/SmartImage";
 
 export function TourCard({ tour }: { tour: TourPackage }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
       <Link
         href={`/tours/${tour.slug}`}
-        className="relative aspect-[16/10] w-full overflow-hidden bg-navy/5"
+        className="relative aspect-[4/3] w-full overflow-hidden bg-navy/10"
       >
-        <Image
+        <SmartImage
           src={tour.heroImage}
           alt={tour.title}
-          fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover object-center transition duration-500 group-hover:scale-[1.03]"
+          className="transition duration-500 group-hover:scale-[1.03]"
         />
-        <span className="absolute left-3 top-3 rounded-full bg-araku px-3 py-1 text-xs font-semibold text-white shadow-sm">
+        <span className="absolute left-3 top-3 z-10 rounded-full bg-araku px-3 py-1 text-xs font-semibold text-white shadow-sm">
           {tour.destination} • {tour.durationLabel}
         </span>
       </Link>

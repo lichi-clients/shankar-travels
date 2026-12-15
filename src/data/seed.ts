@@ -173,11 +173,11 @@ export const VEHICLES_SEED: Vehicle[] = [
     priceOnRequest: true,
     description:
       "Spacious Toyota Innova and Innova Crysta MUVs built for long highway drives, Eastern Ghats hill climbs and executive airport pickups.",
-    primaryImage: "/media/photos/innova-crysta-white-front-01.webp",
+    primaryImage: "/media/photos/innova-white-angle-03.webp",
     images: [
+      { src: "/media/photos/innova-white-angle-03.webp", alt: "Toyota Innova white exterior", view: "exterior" },
       { src: "/media/photos/innova-crysta-white-front-01.webp", alt: "Toyota Innova Crysta front view", view: "exterior" },
       { src: "/media/photos/innova-crysta-white-rear-02.webp", alt: "Toyota Innova Crysta rear view", view: "exterior" },
-      { src: "/media/photos/innova-white-angle-03.webp", alt: "Toyota Innova white exterior", view: "exterior" },
     ],
     sortOrder: 5,
     isPublished: true,
@@ -424,12 +424,13 @@ export const VEHICLES_SEED: Vehicle[] = [
     priceOnRequest: true,
     description:
       "Black Mahindra Thar SUV for special occasions, wedding entries, coastal drives and leisure trips.",
-    primaryImage: "/media/photos/thar-black-front-01.webp",
+    primaryImage: "/media/photos/thar-black-front-angle-08.webp",
     images: [
+      { src: "/media/photos/thar-black-front-angle-08.webp", alt: "Mahindra Thar parked front angle", view: "exterior" },
+      { src: "/media/photos/thar-black-side-05.webp", alt: "Mahindra Thar side profile", view: "exterior" },
+      { src: "/media/photos/thar-black-rear-angle-07.webp", alt: "Mahindra Thar rear angle", view: "exterior" },
       { src: "/media/photos/thar-black-front-01.webp", alt: "Mahindra Thar black front view", view: "exterior" },
       { src: "/media/photos/thar-black-angle-02.webp", alt: "Mahindra Thar front angle", view: "exterior" },
-      { src: "/media/photos/thar-black-side-05.webp", alt: "Mahindra Thar side profile", view: "exterior" },
-      { src: "/media/photos/thar-black-front-angle-08.webp", alt: "Mahindra Thar parked front angle", view: "exterior" },
     ],
     sortOrder: 16,
     isPublished: true,
@@ -589,7 +590,7 @@ export const TOURS_SEED: TourPackage[] = [
     inclusions: ["AC 6+1 Seater New 2026 Ertiga", "Fuel & driver allowance for chosen slab"],
     exclusions: ["Toll charges", "Parking fees", "Driver food extra"],
     note: null,
-    heroImage: "/media/photos/ertiga-white-trees-10.webp",
+    heroImage: "/media/photos/ertiga-white-side-03.webp",
     sortOrder: 2,
     isPublished: true,
   },
@@ -629,7 +630,7 @@ export const TOURS_SEED: TourPackage[] = [
     inclusions: ["AC 6+1 Seater Ertiga", "Toll charges included", "Parking fees included"],
     exclusions: ["Driver food extra", "Entry tickets & meals"],
     note: null,
-    heroImage: "/media/photos/ertiga-white-palms-11.webp",
+    heroImage: "/media/photos/ertiga-white-trees-10.webp",
     sortOrder: 4,
     isPublished: true,
   },
@@ -656,7 +657,7 @@ export const TOURS_SEED: TourPackage[] = [
     ],
     exclusions: ["Driver food extra", "Entry tickets & meals"],
     note: "Includes Stop #15 Madagada View Point. Confirm exact night halt/stay details on call or WhatsApp.",
-    heroImage: "/media/photos/ertiga-white-road-12.webp",
+    heroImage: "/media/photos/ertiga-silver-angle-08.webp",
     sortOrder: 5,
     isPublished: true,
   },
@@ -847,7 +848,7 @@ export const EXPLORE_ATTRACTIONS: ExploreAttraction[] = [
     highlightTag: "Viewpoints & Cascades",
     summary:
       "High-altitude Eastern Ghats ridges, misty valley lookouts and cool forest water cascades along the Araku Valley circuit.",
-    image: "/media/photos/ertiga-white-palms-11.webp",
+    image: "/media/photos/ertiga-white-trees-10.webp",
     relatedTourSlug: "araku-valley-1-day-ertiga",
   },
   {
@@ -857,7 +858,7 @@ export const EXPLORE_ATTRACTIONS: ExploreAttraction[] = [
     highlightTag: "2-Day Exclusive Stop",
     summary:
       "Above-the-clouds morning viewpoint featured as Stop #15 in our 2 Days / 1 Night Araku Valley Ertiga tour package.",
-    image: "/media/photos/ertiga-white-road-12.webp",
+    image: "/media/photos/ertiga-silver-angle-08.webp",
     relatedTourSlug: "araku-valley-2-days-1-night-ertiga",
   },
 ];

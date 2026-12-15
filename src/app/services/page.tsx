@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { getPublishedServices } from "@/lib/data";
 import { ServiceIcon } from "@/components/ServiceIcon";
+import { SmartImage } from "@/components/SmartImage";
 
 export const metadata: Metadata = {
   title: "Travel Services in Visakhapatnam",
@@ -38,16 +38,14 @@ export default async function ServicesPage() {
           >
             <Link
               href={`/services/${srv.slug}`}
-              className="relative aspect-[16/10] w-full overflow-hidden bg-navy/5"
+              className="relative aspect-[4/3] w-full overflow-hidden bg-navy/10"
             >
-              <Image
+              <SmartImage
                 src={srv.image}
                 alt={srv.title}
-                fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="object-cover"
               />
-              <div className="absolute left-3 top-3 flex h-10 w-10 items-center justify-center rounded-xl bg-navy/90 text-white shadow">
+              <div className="absolute left-3 top-3 z-10 flex h-10 w-10 items-center justify-center rounded-xl bg-navy/90 text-white shadow">
                 <ServiceIcon name={srv.iconName} className="h-5 w-5" />
               </div>
             </Link>

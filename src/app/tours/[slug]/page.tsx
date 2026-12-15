@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { notFound } from "next/navigation";
+import { SmartImage } from "@/components/SmartImage";
 import {
   ArrowLeft,
   CalendarCheck,
@@ -73,16 +73,14 @@ export default async function TourDetailPage({
       <div className="mt-6 grid gap-8 lg:grid-cols-12">
         {/* Main Content */}
         <div className="space-y-8 lg:col-span-7">
-          <div className="relative aspect-[16/10] overflow-hidden rounded-3xl border border-border bg-navy/5">
-            <Image
+          <div className="relative aspect-[4/3] md:aspect-[16/10] overflow-hidden rounded-3xl border border-border bg-navy/10">
+            <SmartImage
               src={tour.heroImage}
               alt={tour.title}
-              fill
               priority
               sizes="(max-width: 1024px) 100vw, 680px"
-              className="object-cover"
             />
-            <span className="absolute left-4 top-4 rounded-full bg-araku px-3.5 py-1.5 text-xs font-semibold text-white shadow">
+            <span className="absolute left-4 top-4 z-10 rounded-full bg-araku px-3.5 py-1.5 text-xs font-semibold text-white shadow">
               {tour.destination} • {tour.durationLabel}
             </span>
           </div>

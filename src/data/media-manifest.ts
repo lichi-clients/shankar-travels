@@ -8,6 +8,8 @@ export type VehicleCategorySlug =
 
 export type MediaPhotoCategory = VehicleCategorySlug | 'brand' | 'excluded';
 
+export type MediaFitMode = 'cover' | 'contain-blur';
+
 export interface MediaPhotoEntry {
   id: string;
   code: string;
@@ -21,6 +23,8 @@ export interface MediaPhotoEntry {
   orientation: 'landscape' | 'portrait' | 'square';
   width: number;
   height: number;
+  focus: string;
+  fit: MediaFitMode;
   useForHero: boolean;
   excludeFromGallery: boolean;
   needsReview: boolean;
@@ -59,7 +63,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Excluded from public gallery: headrest covers show \"SRI SAI DURGA\" / \"KS TRAVELS\""
+    "reviewNote": "Excluded from public gallery: headrest covers show \"SRI SAI DURGA\" / \"KS TRAVELS\"",
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0034",
@@ -77,7 +83,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Excluded from public gallery: shows \"SLG TRAVELS\" decal on side"
+    "reviewNote": "Excluded from public gallery: shows \"SLG TRAVELS\" decal on side",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0035",
@@ -95,7 +103,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0036",
@@ -113,7 +123,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "White Maruti sedan (AP39WT0976) — styled grille resembles Ciaz/custom Dzire; confirm exact model"
+    "reviewNote": "White Maruti sedan (AP39WT0976) — styled grille resembles Ciaz/custom Dzire; confirm exact model",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0037",
@@ -131,7 +143,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0038",
@@ -149,7 +163,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Excluded from public gallery: headrest covers show \"SRI SAI DURGA\""
+    "reviewNote": "Excluded from public gallery: headrest covers show \"SRI SAI DURGA\"",
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0039",
@@ -167,7 +183,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0040",
@@ -185,7 +203,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0041",
@@ -203,7 +223,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0042",
@@ -221,7 +243,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": true,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0043",
@@ -239,7 +263,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0044",
@@ -257,7 +283,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0045",
@@ -275,7 +303,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0046",
@@ -293,7 +323,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0049",
@@ -311,7 +343,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0050",
@@ -329,7 +363,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0051",
@@ -347,7 +383,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0052",
@@ -365,7 +403,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 72%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0053",
@@ -383,7 +423,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0054",
@@ -401,7 +443,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 72%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0055",
@@ -419,7 +463,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0056",
@@ -437,7 +483,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0057",
@@ -455,7 +503,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0058",
@@ -473,7 +523,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0059",
@@ -491,7 +543,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0060",
@@ -509,7 +563,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0061",
@@ -527,7 +583,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0062",
@@ -545,7 +603,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0063",
@@ -563,7 +623,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Identified visually as Maruti Suzuki Grand Vitara (showroom)"
+    "reviewNote": "Identified visually as Maruti Suzuki Grand Vitara (showroom)",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0064",
@@ -581,7 +643,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "GRAND VITARA badge visible on tailgate"
+    "reviewNote": "GRAND VITARA badge visible on tailgate",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0065",
@@ -599,7 +663,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Identified visually as Maruti Suzuki Grand Vitara (showroom)"
+    "reviewNote": "Identified visually as Maruti Suzuki Grand Vitara (showroom)",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0066",
@@ -617,7 +683,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0067",
@@ -635,7 +703,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 58%",
+    "fit": "cover"
   },
   {
     "id": "wa0068",
@@ -653,7 +723,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0069",
@@ -671,7 +743,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0070",
@@ -689,7 +763,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 58%",
+    "fit": "cover"
   },
   {
     "id": "wa0071",
@@ -707,7 +783,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0072",
@@ -725,7 +803,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0073",
@@ -743,7 +823,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0074",
@@ -761,7 +843,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0075",
@@ -779,7 +863,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Identified visually as Maruti Suzuki Fronx (Nexa crossover), distinct from Brezza"
+    "reviewNote": "Identified visually as Maruti Suzuki Fronx (Nexa crossover), distinct from Brezza",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0076",
@@ -797,7 +883,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0077",
@@ -815,7 +903,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Identified visually as Maruti Suzuki Fronx in Nexa showroom"
+    "reviewNote": "Identified visually as Maruti Suzuki Fronx in Nexa showroom",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0078",
@@ -833,7 +923,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": true,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 65%",
+    "fit": "cover"
   },
   {
     "id": "wa0079",
@@ -851,7 +943,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0080",
@@ -869,7 +963,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0081",
@@ -887,7 +983,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0082",
@@ -905,7 +1003,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": true,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 72%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0083",
@@ -923,7 +1023,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0084",
@@ -941,7 +1043,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0085",
@@ -959,7 +1063,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0086",
@@ -977,7 +1083,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0087",
@@ -995,7 +1103,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Top edge has partial shop sign reflection/crop"
+    "reviewNote": "Top edge has partial shop sign reflection/crop",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0088",
@@ -1013,7 +1123,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0089",
@@ -1031,7 +1143,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0090",
@@ -1049,7 +1163,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0091",
@@ -1067,7 +1183,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": true,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 78%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0092",
@@ -1085,7 +1203,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 78%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0093",
@@ -1103,7 +1223,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Identified visually as Maruti Suzuki Fronx"
+    "reviewNote": "Identified visually as Maruti Suzuki Fronx",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0094",
@@ -1121,7 +1243,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0095",
@@ -1139,7 +1263,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0096",
@@ -1157,7 +1283,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0097",
@@ -1175,7 +1303,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": true,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0098",
@@ -1193,7 +1323,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0099",
@@ -1211,7 +1343,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": true,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 62%",
+    "fit": "cover"
   },
   {
     "id": "wa0100",
@@ -1229,7 +1363,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0101",
@@ -1247,7 +1383,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0102",
@@ -1265,7 +1403,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0103",
@@ -1283,7 +1423,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0104",
@@ -1301,7 +1443,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0105",
@@ -1319,7 +1463,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0106",
@@ -1337,7 +1483,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0107",
@@ -1355,7 +1503,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0108",
@@ -1373,7 +1523,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0109",
@@ -1391,7 +1543,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Shows temporary registration plate T0225KL1369C instead of Shankar Travels plate"
+    "reviewNote": "Shows temporary registration plate T0225KL1369C instead of Shankar Travels plate",
+    "focus": "50% 78%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0110",
@@ -1409,7 +1563,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0111",
@@ -1427,7 +1583,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0112",
@@ -1445,7 +1603,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0113",
@@ -1463,7 +1623,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0114",
@@ -1481,7 +1643,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0115",
@@ -1499,7 +1663,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 78%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0116",
@@ -1517,7 +1683,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0117",
@@ -1535,7 +1703,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0118",
@@ -1553,7 +1723,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0119",
@@ -1571,7 +1743,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0120",
@@ -1589,7 +1763,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0121",
@@ -1607,7 +1783,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0122",
@@ -1625,7 +1803,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0123",
@@ -1643,7 +1823,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0124",
@@ -1661,7 +1843,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": true,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 72%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0125",
@@ -1679,7 +1863,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0126",
@@ -1697,7 +1883,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0127",
@@ -1715,7 +1903,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": true,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 72%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0128",
@@ -1733,7 +1923,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0129",
@@ -1751,7 +1943,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0130",
@@ -1769,7 +1963,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Same white Maruti sedan style as WA0036; confirm Dzire vs Ciaz"
+    "reviewNote": "Same white Maruti sedan style as WA0036; confirm Dzire vs Ciaz",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0131",
@@ -1787,7 +1983,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0132",
@@ -1805,7 +2003,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0133",
@@ -1823,7 +2023,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0134",
@@ -1841,7 +2043,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": true,
-    "reviewNote": "Tan quilted leather rear bench — appears to be Ertiga/Innova MUV interior; confirm exact vehicle"
+    "reviewNote": "Tan quilted leather rear bench — appears to be Ertiga/Innova MUV interior; confirm exact vehicle",
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0135",
@@ -1859,7 +2063,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0136",
@@ -1877,7 +2083,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Poster contains an unconfirmed secondary phone number and Ramalayam address — excluded"
+    "reviewNote": "Poster contains an unconfirmed secondary phone number and Ramalayam address — excluded",
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0137",
@@ -1895,7 +2103,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0138",
@@ -1913,7 +2123,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0139",
@@ -1931,7 +2143,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0140",
@@ -1949,7 +2163,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0141",
@@ -1967,7 +2183,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   },
   {
     "id": "wa0142",
@@ -1985,7 +2203,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0143",
@@ -2003,7 +2223,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0144",
@@ -2021,7 +2243,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0145",
@@ -2039,7 +2263,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0146",
@@ -2057,7 +2283,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0147",
@@ -2075,7 +2303,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0148",
@@ -2093,7 +2323,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0149",
@@ -2111,7 +2343,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0151",
@@ -2129,7 +2363,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0152",
@@ -2147,7 +2383,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0153",
@@ -2165,7 +2403,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Poster lists Gandhi Nagar 530048 address — excluded"
+    "reviewNote": "Poster lists Gandhi Nagar 530048 address — excluded",
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0155",
@@ -2183,7 +2423,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Poster for SC Self Driving brand — excluded"
+    "reviewNote": "Poster for SC Self Driving brand — excluded",
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0156",
@@ -2201,7 +2443,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Promotional text poster with AI supercar — excluded"
+    "reviewNote": "Promotional text poster with AI supercar — excluded",
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0157",
@@ -2219,7 +2463,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Separate \"Self Driving Cars\" brand logo — excluded from main site"
+    "reviewNote": "Separate \"Self Driving Cars\" brand logo — excluded from main site",
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0158",
@@ -2237,7 +2483,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0159",
@@ -2255,7 +2503,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": true,
     "needsReview": true,
-    "reviewNote": "Alternate concept logo with supercar background"
+    "reviewNote": "Alternate concept logo with supercar background",
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0162",
@@ -2273,7 +2523,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "contain-blur"
   },
   {
     "id": "wa0163",
@@ -2291,7 +2543,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 58%",
+    "fit": "cover"
   },
   {
     "id": "wa0164",
@@ -2309,7 +2563,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 60%",
+    "fit": "cover"
   },
   {
     "id": "wa0165",
@@ -2327,7 +2583,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 58%",
+    "fit": "cover"
   },
   {
     "id": "wa0166",
@@ -2345,7 +2603,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 58%",
+    "fit": "cover"
   },
   {
     "id": "wa0167",
@@ -2363,7 +2623,9 @@ export const MEDIA_PHOTOS: MediaPhotoEntry[] = [
     "useForHero": false,
     "excludeFromGallery": false,
     "needsReview": false,
-    "reviewNote": null
+    "reviewNote": null,
+    "focus": "50% 55%",
+    "fit": "cover"
   }
 ];
 

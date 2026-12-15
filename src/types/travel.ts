@@ -1,6 +1,6 @@
-import type { VehicleCategorySlug } from "@/data/media-manifest";
+import type { MediaFitMode, VehicleCategorySlug } from "@/data/media-manifest";
 
-export type { VehicleCategorySlug };
+export type { MediaFitMode, VehicleCategorySlug };
 
 export interface VehicleCategoryInfo {
   slug: VehicleCategorySlug;
@@ -22,7 +22,13 @@ export interface Vehicle {
   priceOnRequest: boolean;
   description: string;
   primaryImage: string;
-  images: { src: string; alt: string; view: "exterior" | "interior" }[];
+  images: {
+    src: string;
+    alt: string;
+    view: "exterior" | "interior";
+    focus?: string;
+    fit?: MediaFitMode;
+  }[];
   adminNote?: string | null;
   sortOrder: number;
   isPublished: boolean;

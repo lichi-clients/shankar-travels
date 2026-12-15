@@ -146,7 +146,7 @@ INSERT INTO public.vehicles (
   'veh-innova-crysta', 'toyota-innova-crysta', 'Toyota Innova Crysta', 'suv-muv', 'SUV / MUV',
   NULL, true, ARRAY['Outstation Trips', 'Araku & Lambasingi', 'Corporate Guests']::text[], ARRAY['Dual-Zone AC', 'Captain/Bench Comfort', 'Highway Cruiser']::text[],
   'Call for fare', true, 'Spacious Toyota Innova and Innova Crysta MUVs built for long highway drives, Eastern Ghats hill climbs and executive airport pickups.',
-  '/media/photos/innova-crysta-white-front-01.webp', '[{"src":"/media/photos/innova-crysta-white-front-01.webp","alt":"Toyota Innova Crysta front view","view":"exterior"},{"src":"/media/photos/innova-crysta-white-rear-02.webp","alt":"Toyota Innova Crysta rear view","view":"exterior"},{"src":"/media/photos/innova-white-angle-03.webp","alt":"Toyota Innova white exterior","view":"exterior"}]'::jsonb, NULL,
+  '/media/photos/innova-white-angle-03.webp', '[{"src":"/media/photos/innova-white-angle-03.webp","alt":"Toyota Innova white exterior","view":"exterior"},{"src":"/media/photos/innova-crysta-white-front-01.webp","alt":"Toyota Innova Crysta front view","view":"exterior"},{"src":"/media/photos/innova-crysta-white-rear-02.webp","alt":"Toyota Innova Crysta rear view","view":"exterior"}]'::jsonb, NULL,
   5, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -454,7 +454,7 @@ INSERT INTO public.vehicles (
   'veh-thar', 'mahindra-thar', 'Mahindra Thar', 'luxury-premium', 'Luxury & Premium',
   NULL, true, ARRAY['Weddings & Photoshoots', 'Leisure Drives', 'Hill Explorations']::text[], ARRAY['AC Cabin', 'Bold Black Stance', 'Lifestyle SUV']::text[],
   'Call for fare', true, 'Black Mahindra Thar SUV for special occasions, wedding entries, coastal drives and leisure trips.',
-  '/media/photos/thar-black-front-01.webp', '[{"src":"/media/photos/thar-black-front-01.webp","alt":"Mahindra Thar black front view","view":"exterior"},{"src":"/media/photos/thar-black-angle-02.webp","alt":"Mahindra Thar front angle","view":"exterior"},{"src":"/media/photos/thar-black-side-05.webp","alt":"Mahindra Thar side profile","view":"exterior"},{"src":"/media/photos/thar-black-front-angle-08.webp","alt":"Mahindra Thar parked front angle","view":"exterior"}]'::jsonb, NULL,
+  '/media/photos/thar-black-front-angle-08.webp', '[{"src":"/media/photos/thar-black-front-angle-08.webp","alt":"Mahindra Thar parked front angle","view":"exterior"},{"src":"/media/photos/thar-black-side-05.webp","alt":"Mahindra Thar side profile","view":"exterior"},{"src":"/media/photos/thar-black-rear-angle-07.webp","alt":"Mahindra Thar rear angle","view":"exterior"},{"src":"/media/photos/thar-black-front-01.webp","alt":"Mahindra Thar black front view","view":"exterior"},{"src":"/media/photos/thar-black-angle-02.webp","alt":"Mahindra Thar front angle","view":"exterior"}]'::jsonb, NULL,
   16, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -596,7 +596,7 @@ INSERT INTO public.tours (
   'tour-vizag-local-ertiga', 'vizag-local-sightseeing-ertiga', 'Vizag Local Sightseeing — Ertiga (6+1 Seater, 2026)', 'Vizag Local — Ertiga (6+1)', 'Vizag Local',
   '8 / 10 / 12 Hours', 'Maruti Suzuki Ertiga (New 2026 Model)', 'maruti-suzuki-ertiga', '6+1 Seater',
   3200, '[{"label":"8 Hours / 80 Km","hoursKm":"8 hrs • 80 km limit","priceInr":3200},{"label":"10 Hours / 100 Km","hoursKm":"10 hrs • 100 km limit","priceInr":3500},{"label":"12 Hours / 120 Km","hoursKm":"12 hrs • 120 km limit","priceInr":4200}]'::jsonb, ARRAY['Customisable across Visakhapatnam sightseeing points', 'Pickup from Madhurawada or anywhere in Vizag']::text[], ARRAY['AC 6+1 Seater New 2026 Ertiga', 'Fuel & driver allowance for chosen slab']::text[],
-  ARRAY['Toll charges', 'Parking fees', 'Driver food extra']::text[], NULL, '/media/photos/ertiga-white-trees-10.webp', 2, true
+  ARRAY['Toll charges', 'Parking fees', 'Driver food extra']::text[], NULL, '/media/photos/ertiga-white-side-03.webp', 2, true
 )
 ON CONFLICT (id) DO UPDATE SET
   slug = EXCLUDED.slug,
@@ -652,7 +652,7 @@ INSERT INTO public.tours (
   'tour-araku-1day-ertiga', 'araku-valley-1-day-ertiga', 'Araku Valley 1-Day Tour Package — Ertiga (6+1 Seater)', 'Araku 1-Day — Ertiga (6+1)', 'Araku Valley',
   '1 Day Trip', 'Maruti Suzuki Ertiga (New 2026 Model)', 'maruti-suzuki-ertiga', '6+1 Seater',
   8500, '[{"label":"1 Day Araku Package","hoursKm":"14 sightseeing spots","priceInr":8500}]'::jsonb, ARRAY['Dumuku View Point', 'Katika Water Falls', 'Borra Caves', 'Anantagiri Coffee Plantations', 'Galikonda View Point', 'Wooden Bridge', 'Sunkarametta Coffee Plantations', 'Strawberry Gardens', 'Coffee Museum', 'Tribal Museum Araku', 'Araku Chocolate Factory', 'Padmapuram Gardens', 'Araku Pinery', 'Chaparai Water Cascade']::text[], ARRAY['AC 6+1 Seater Ertiga', 'Toll charges included', 'Parking fees included']::text[],
-  ARRAY['Driver food extra', 'Entry tickets & meals']::text[], NULL, '/media/photos/ertiga-white-palms-11.webp', 4, true
+  ARRAY['Driver food extra', 'Entry tickets & meals']::text[], NULL, '/media/photos/ertiga-white-trees-10.webp', 4, true
 )
 ON CONFLICT (id) DO UPDATE SET
   slug = EXCLUDED.slug,
@@ -680,7 +680,7 @@ INSERT INTO public.tours (
   'tour-araku-2day-ertiga', 'araku-valley-2-days-1-night-ertiga', 'Araku Valley 2 Days / 1 Night Package — Ertiga (6+1 Seater)', 'Araku 2D/1N — Ertiga (6+1)', 'Araku Valley',
   '2 Days / 1 Night', 'Maruti Suzuki Ertiga (New 2026 Model)', 'maruti-suzuki-ertiga', '6+1 Seater',
   10500, '[{"label":"2 Days / 1 Night Package","hoursKm":"15 sightseeing spots + 1 night included","priceInr":10500}]'::jsonb, ARRAY['Dumuku View Point', 'Katika Water Falls', 'Borra Caves', 'Anantagiri Coffee Plantations', 'Galikonda View Point', 'Wooden Bridge', 'Sunkarametta Coffee Plantations', 'Strawberry Gardens', 'Coffee Museum', 'Tribal Museum Araku', 'Araku Chocolate Factory', 'Padmapuram Gardens', 'Araku Pinery', 'Chaparai Water Cascade', 'Madagada View Point']::text[], ARRAY['AC 6+1 Seater Ertiga', '1 night included', 'Toll charges included', 'Parking fees included']::text[],
-  ARRAY['Driver food extra', 'Entry tickets & meals']::text[], 'Includes Stop #15 Madagada View Point. Confirm exact night halt/stay details on call or WhatsApp.', '/media/photos/ertiga-white-road-12.webp', 5, true
+  ARRAY['Driver food extra', 'Entry tickets & meals']::text[], 'Includes Stop #15 Madagada View Point. Confirm exact night halt/stay details on call or WhatsApp.', '/media/photos/ertiga-silver-angle-08.webp', 5, true
 )
 ON CONFLICT (id) DO UPDATE SET
   slug = EXCLUDED.slug,
@@ -820,12 +820,12 @@ ON CONFLICT (id) DO UPDATE SET
 -- 5. Gallery Photos & Videos (excluding brand logos & marketing posters)
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0033', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-01.webp', '/media/thumbs/tempo-traveller-interior-01.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'landscape',
-  1280, 960, NULL, NULL, false, true,
+  1280, 960, '50% 55%', 'cover', NULL, NULL, false, true,
   true, 'Excluded from public gallery: headrest covers show "SRI SAI DURGA" / "KS TRAVELS"', 1, false
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -837,6 +837,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -844,12 +846,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0034', 'Force Tempo Traveller', '/media/photos/tempo-traveller-blue-decals-01.webp', '/media/thumbs/tempo-traveller-blue-decals-01.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'landscape',
-  1600, 739, NULL, NULL, false, true,
+  1600, 739, '50% 60%', 'contain-blur', NULL, NULL, false, true,
   true, 'Excluded from public gallery: shows "SLG TRAVELS" decal on side', 2, false
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -861,6 +863,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -868,12 +872,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0035', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-02.webp', '/media/thumbs/tempo-traveller-interior-02.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'landscape',
-  1600, 739, NULL, NULL, false, false,
+  1600, 739, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 3, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -885,6 +889,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -892,12 +898,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0036', 'AC Sedan', '/media/photos/maruti-sedan-white-front.webp', '/media/thumbs/maruti-sedan-white-front.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  921, 1145, NULL, NULL, false, false,
+  921, 1145, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'White Maruti sedan (AP39WT0976) — styled grille resembles Ciaz/custom Dzire; confirm exact model', 4, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -909,6 +915,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -916,12 +924,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0037', 'Force Tempo Traveller', '/media/photos/tempo-traveller-front-garland-02.webp', '/media/thumbs/tempo-traveller-front-garland-02.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  739, 1600, NULL, NULL, false, false,
+  739, 1600, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 5, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -933,6 +941,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -940,12 +950,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0038', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-03.webp', '/media/thumbs/tempo-traveller-interior-03.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'landscape',
-  1280, 960, NULL, NULL, false, true,
+  1280, 960, '50% 55%', 'cover', NULL, NULL, false, true,
   true, 'Excluded from public gallery: headrest covers show "SRI SAI DURGA"', 6, false
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -957,6 +967,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -964,12 +976,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0039', 'Force Tempo Traveller', '/media/photos/tempo-traveller-highway-03.webp', '/media/thumbs/tempo-traveller-highway-03.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'landscape',
-  1600, 739, NULL, NULL, false, false,
+  1600, 739, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 7, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -981,6 +993,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -988,12 +1002,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0040', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-04.webp', '/media/thumbs/tempo-traveller-interior-04.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'landscape',
-  1280, 960, NULL, NULL, false, false,
+  1280, 960, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 8, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1005,6 +1019,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1012,12 +1028,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0041', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-05.webp', '/media/thumbs/tempo-traveller-interior-05.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'landscape',
-  1600, 1200, NULL, NULL, false, false,
+  1600, 1200, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 9, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1029,6 +1045,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1036,12 +1054,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0042', 'Force Tempo Traveller', '/media/photos/tempo-traveller-red-shankar-04.webp', '/media/thumbs/tempo-traveller-red-shankar-04.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'landscape',
-  1152, 863, NULL, NULL, false, false,
+  1152, 863, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 10, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1053,6 +1071,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1060,12 +1080,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0043', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-06.webp', '/media/thumbs/tempo-traveller-interior-06.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'portrait',
-  960, 1280, NULL, NULL, false, false,
+  960, 1280, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 11, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1077,6 +1097,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1084,12 +1106,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0044', 'Force Tempo Traveller', '/media/photos/tempo-traveller-front-shankar-05.webp', '/media/thumbs/tempo-traveller-front-shankar-05.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  863, 1152, NULL, NULL, false, false,
+  863, 1152, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 12, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1101,6 +1123,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1108,12 +1132,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0045', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-07.webp', '/media/thumbs/tempo-traveller-interior-07.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'portrait',
-  960, 1280, NULL, NULL, false, false,
+  960, 1280, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 13, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1125,6 +1149,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1132,12 +1158,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0046', 'Force Tempo Traveller', '/media/photos/tempo-traveller-rear-shankar-06.webp', '/media/thumbs/tempo-traveller-rear-shankar-06.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  863, 1152, NULL, NULL, false, false,
+  863, 1152, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 14, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1149,6 +1175,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1156,12 +1184,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0049', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-08.webp', '/media/thumbs/tempo-traveller-interior-08.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'portrait',
-  738, 1600, NULL, NULL, false, false,
+  738, 1600, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 15, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1173,6 +1201,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1180,12 +1210,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0050', 'BMW X5', '/media/photos/bmw-x5-white-front-01.webp', '/media/thumbs/bmw-x5-white-front-01.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  768, 1214, NULL, NULL, false, false,
+  768, 1214, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 16, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1197,6 +1227,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1204,12 +1236,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0051', 'BMW X7', '/media/photos/bmw-x7-white-front-02.webp', '/media/thumbs/bmw-x7-white-front-02.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  864, 1231, NULL, NULL, false, false,
+  864, 1231, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 17, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1221,6 +1253,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1228,12 +1262,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0052', 'Hyundai Creta', '/media/photos/creta-white-front-01.webp', '/media/thumbs/creta-white-front-01.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  737, 1194, NULL, NULL, false, false,
+  737, 1194, '50% 72%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 18, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1245,6 +1279,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1252,12 +1288,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0053', 'Hyundai Creta', '/media/photos/creta-white-angle-02.webp', '/media/thumbs/creta-white-angle-02.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  896, 1194, NULL, NULL, false, false,
+  896, 1194, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 19, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1269,6 +1305,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1276,12 +1314,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0054', 'Mahindra XUV700', '/media/photos/xuv700-navy-rain-01.webp', '/media/thumbs/xuv700-navy-rain-01.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  768, 1200, NULL, NULL, false, false,
+  768, 1200, '50% 72%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 20, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1293,6 +1331,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1300,12 +1340,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0055', 'Mahindra XUV700', '/media/photos/xuv700-navy-showroom-02.webp', '/media/thumbs/xuv700-navy-showroom-02.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  832, 1099, NULL, NULL, false, false,
+  832, 1099, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 21, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1317,6 +1357,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1324,12 +1366,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0056', 'Maruti Suzuki Dzire', '/media/photos/dzire-grey-front.webp', '/media/thumbs/dzire-grey-front.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  896, 1195, NULL, NULL, false, false,
+  896, 1195, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 22, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1341,6 +1383,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1348,12 +1392,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0057', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-angle-01.webp', '/media/thumbs/ertiga-white-angle-01.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  960, 1280, NULL, NULL, false, false,
+  960, 1280, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 23, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1365,6 +1409,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1372,12 +1418,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0058', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-angle-02.webp', '/media/thumbs/ertiga-white-angle-02.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  960, 1280, NULL, NULL, false, false,
+  960, 1280, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 24, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1389,6 +1435,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1396,12 +1444,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0059', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-side-03.webp', '/media/thumbs/ertiga-white-side-03.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  1280, 960, NULL, NULL, false, false,
+  1280, 960, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 25, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1413,6 +1461,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1420,12 +1470,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0060', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-side-04.webp', '/media/thumbs/ertiga-white-side-04.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  1280, 960, NULL, NULL, false, false,
+  1280, 960, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 26, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1437,6 +1487,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1444,12 +1496,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0061', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-rear-05.webp', '/media/thumbs/ertiga-white-rear-05.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  960, 1280, NULL, NULL, false, false,
+  960, 1280, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 27, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1461,6 +1513,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1468,12 +1522,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0063', 'Midsize SUV', '/media/photos/grand-vitara-silver-angle-01.webp', '/media/thumbs/grand-vitara-silver-angle-01.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  762, 1256, NULL, NULL, false, false,
+  762, 1256, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'Identified visually as Maruti Suzuki Grand Vitara (showroom)', 28, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1485,6 +1539,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1492,12 +1548,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0064', 'Midsize SUV', '/media/photos/grand-vitara-silver-rear-02.webp', '/media/thumbs/grand-vitara-silver-rear-02.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  864, 1096, NULL, NULL, false, false,
+  864, 1096, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'GRAND VITARA badge visible on tailgate', 29, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1509,6 +1565,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1516,12 +1574,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0065', 'Midsize SUV', '/media/photos/grand-vitara-silver-front-03.webp', '/media/thumbs/grand-vitara-silver-front-03.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  864, 1103, NULL, NULL, false, false,
+  864, 1103, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'Identified visually as Maruti Suzuki Grand Vitara (showroom)', 30, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1533,6 +1591,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1540,12 +1600,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0066', 'Honda Amaze', '/media/photos/amaze-white-side-01.webp', '/media/thumbs/amaze-white-side-01.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  1173, 832, NULL, NULL, false, false,
+  1173, 832, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 31, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1557,6 +1617,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1564,12 +1626,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0067', 'Honda Amaze', '/media/photos/amaze-white-front-02.webp', '/media/thumbs/amaze-white-front-02.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  1184, 864, NULL, NULL, false, false,
+  1184, 864, '50% 58%', 'cover', NULL, NULL, false, false,
   false, NULL, 32, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1581,6 +1643,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1588,12 +1652,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0068', 'Honda Amaze', '/media/photos/amaze-white-profile-03.webp', '/media/thumbs/amaze-white-profile-03.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  735, 487, NULL, NULL, false, false,
+  735, 487, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 33, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1605,6 +1669,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1612,12 +1678,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0069', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-silver-side-06.webp', '/media/thumbs/ertiga-silver-side-06.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  1600, 1200, NULL, NULL, false, false,
+  1600, 1200, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 34, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1629,6 +1695,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1636,12 +1704,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0070', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-silver-rear-07.webp', '/media/thumbs/ertiga-silver-rear-07.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  1600, 1200, NULL, NULL, false, false,
+  1600, 1200, '50% 58%', 'cover', NULL, NULL, false, false,
   false, NULL, 35, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1653,6 +1721,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1660,12 +1730,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0071', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-silver-angle-08.webp', '/media/thumbs/ertiga-silver-angle-08.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  1600, 1200, NULL, NULL, false, false,
+  1600, 1200, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 36, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1677,6 +1747,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1684,12 +1756,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0072', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-silver-front-09.webp', '/media/thumbs/ertiga-silver-front-09.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  1200, 1600, NULL, NULL, false, false,
+  1200, 1600, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 37, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1701,6 +1773,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1708,12 +1782,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0073', 'Maruti Suzuki Brezza', '/media/photos/brezza-white-side-01.webp', '/media/thumbs/brezza-white-side-01.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 38, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1725,6 +1799,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1732,12 +1808,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0074', 'Maruti Suzuki Brezza', '/media/photos/brezza-white-front-02.webp', '/media/thumbs/brezza-white-front-02.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  864, 1107, NULL, NULL, false, false,
+  864, 1107, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 39, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1749,6 +1825,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1756,12 +1834,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0075', 'Compact Crossover SUV', '/media/photos/fronx-white-angle-01.webp', '/media/thumbs/fronx-white-angle-01.webp',
   'photo', 'suv-muv', 'exterior', 'landscape',
-  1329, 736, NULL, NULL, false, false,
+  1329, 736, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'Identified visually as Maruti Suzuki Fronx (Nexa crossover), distinct from Brezza', 40, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1773,6 +1851,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1780,12 +1860,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0076', 'Maruti Suzuki Brezza', '/media/photos/brezza-white-angle-03.webp', '/media/thumbs/brezza-white-angle-03.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  864, 1099, NULL, NULL, false, false,
+  864, 1099, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 41, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1797,6 +1877,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1804,12 +1886,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0077', 'Compact Crossover SUV', '/media/photos/fronx-white-showroom-02.webp', '/media/thumbs/fronx-white-showroom-02.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  839, 1100, NULL, NULL, false, false,
+  839, 1100, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'Identified visually as Maruti Suzuki Fronx in Nexa showroom', 42, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1821,6 +1903,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1828,12 +1912,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0078', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-trees-10.webp', '/media/thumbs/ertiga-white-trees-10.webp',
   'photo', 'cars', 'exterior', 'landscape',
-  1280, 721, NULL, NULL, false, false,
+  1280, 721, '50% 65%', 'cover', NULL, NULL, false, false,
   false, NULL, 43, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1845,6 +1929,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1852,12 +1938,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0079', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-palms-11.webp', '/media/thumbs/ertiga-white-palms-11.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  928, 1037, NULL, NULL, false, false,
+  928, 1037, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 44, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1869,6 +1955,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1876,12 +1964,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0080', 'Maruti Suzuki Brezza', '/media/photos/brezza-white-rear-04.webp', '/media/thumbs/brezza-white-rear-04.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  864, 1104, NULL, NULL, false, false,
+  864, 1104, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 45, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1893,6 +1981,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1900,12 +1990,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0081', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-road-12.webp', '/media/thumbs/ertiga-white-road-12.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  768, 1252, NULL, NULL, false, false,
+  768, 1252, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 46, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1917,6 +2007,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1924,12 +2016,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0082', 'Toyota Fortuner', '/media/photos/fortuner-white-hills-01.webp', '/media/thumbs/fortuner-white-hills-01.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  960, 1005, NULL, NULL, false, false,
+  960, 1005, '50% 72%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 47, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1941,6 +2033,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1948,12 +2042,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0083', 'Mahindra Thar', '/media/photos/thar-black-front-01.webp', '/media/thumbs/thar-black-front-01.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  672, 1456, NULL, NULL, false, false,
+  672, 1456, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 48, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1965,6 +2059,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1972,12 +2068,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0084', 'Mahindra Thar', '/media/photos/thar-black-angle-02.webp', '/media/thumbs/thar-black-angle-02.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  832, 1156, NULL, NULL, false, false,
+  832, 1156, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 49, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -1989,6 +2085,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -1996,12 +2094,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0085', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-front-13.webp', '/media/thumbs/ertiga-white-front-13.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  960, 1280, NULL, NULL, false, false,
+  960, 1280, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 50, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2013,6 +2111,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2020,12 +2120,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0086', 'Toyota Innova Crysta', '/media/photos/innova-crysta-white-front-01.webp', '/media/thumbs/innova-crysta-white-front-01.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  704, 1387, NULL, NULL, false, false,
+  704, 1387, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 51, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2037,6 +2137,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2044,12 +2146,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0087', 'Mahindra Thar', '/media/photos/thar-black-street-03.webp', '/media/thumbs/thar-black-street-03.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  768, 1263, NULL, NULL, false, false,
+  768, 1263, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'Top edge has partial shop sign reflection/crop', 52, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2061,6 +2163,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2068,12 +2172,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0088', 'Kia Carens', '/media/photos/kia-carens-grey-front-01.webp', '/media/thumbs/kia-carens-grey-front-01.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  896, 1068, NULL, NULL, false, false,
+  896, 1068, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 53, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2085,6 +2189,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2092,12 +2198,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0089', 'Toyota Innova Crysta', '/media/photos/innova-crysta-white-rear-02.webp', '/media/thumbs/innova-crysta-white-rear-02.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  704, 1381, NULL, NULL, false, false,
+  704, 1381, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 54, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2109,6 +2215,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2116,12 +2224,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0090', 'Kia Carens', '/media/photos/kia-carens-grey-rear-02.webp', '/media/thumbs/kia-carens-grey-rear-02.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  896, 1070, NULL, NULL, false, false,
+  896, 1070, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 55, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2133,6 +2241,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2140,12 +2250,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0091', 'Maruti Suzuki Dzire', '/media/photos/dzire-silver-coastal-01.webp', '/media/thumbs/dzire-silver-coastal-01.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  864, 1099, NULL, NULL, false, false,
+  864, 1099, '50% 78%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 56, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2157,6 +2267,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2164,12 +2276,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0092', 'Maruti Suzuki Dzire', '/media/photos/dzire-silver-coastal-02.webp', '/media/thumbs/dzire-silver-coastal-02.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  768, 1259, NULL, NULL, false, false,
+  768, 1259, '50% 78%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 57, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2181,6 +2293,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2188,12 +2302,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0093', 'Compact Crossover SUV', '/media/photos/fronx-white-front-03.webp', '/media/thumbs/fronx-white-front-03.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  768, 1221, NULL, NULL, false, false,
+  768, 1221, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'Identified visually as Maruti Suzuki Fronx', 58, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2205,6 +2319,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2212,12 +2328,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0094', 'Maruti Suzuki Baleno', '/media/photos/baleno-blue-side-01.webp', '/media/thumbs/baleno-blue-side-01.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 59, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2229,6 +2345,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2236,12 +2354,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0095', 'Kia Carens', '/media/photos/kia-carens-grey-side-03.webp', '/media/thumbs/kia-carens-grey-side-03.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 60, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2253,6 +2371,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2260,12 +2380,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0096', 'AC Tourist Coach Bus', '/media/photos/bus-white-front-01.webp', '/media/thumbs/bus-white-front-01.webp',
   'photo', 'buses', 'exterior', 'portrait',
-  867, 1059, NULL, NULL, false, false,
+  867, 1059, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 61, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2277,6 +2397,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2284,12 +2406,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0097', 'AC Tourist Coach Bus', '/media/photos/bus-blue-night-side-02.webp', '/media/thumbs/bus-blue-night-side-02.webp',
   'photo', 'buses', 'exterior', 'landscape',
-  1184, 772, NULL, NULL, false, false,
+  1184, 772, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 62, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2301,6 +2423,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2308,12 +2432,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0098', 'AC Tourist Coach Bus', '/media/photos/bus-white-windshield-03.webp', '/media/thumbs/bus-white-windshield-03.webp',
   'photo', 'buses', 'exterior', 'landscape',
-  1024, 944, NULL, NULL, false, false,
+  1024, 944, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 63, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2325,6 +2449,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2332,12 +2458,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0099', 'Force Urbania', '/media/photos/urbania-grey-side-01.webp', '/media/thumbs/urbania-grey-side-01.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'landscape',
-  1155, 754, NULL, NULL, false, false,
+  1155, 754, '50% 62%', 'cover', NULL, NULL, false, false,
   false, NULL, 64, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2349,6 +2475,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2356,12 +2484,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0100', 'Force Urbania', '/media/photos/urbania-grey-front-02.webp', '/media/thumbs/urbania-grey-front-02.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  827, 1054, NULL, NULL, false, false,
+  827, 1054, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 65, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2373,6 +2501,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2380,12 +2510,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0101', 'AC Tourist Coach Bus', '/media/photos/bus-white-rear-night-04.webp', '/media/thumbs/bus-white-rear-night-04.webp',
   'photo', 'buses', 'exterior', 'portrait',
-  739, 1184, NULL, NULL, false, false,
+  739, 1184, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 66, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2397,6 +2527,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2404,12 +2536,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0102', 'AC Tourist Coach Bus', '/media/photos/bus-white-side-05.webp', '/media/thumbs/bus-white-side-05.webp',
   'photo', 'buses', 'exterior', 'landscape',
-  1118, 864, NULL, NULL, false, false,
+  1118, 864, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 67, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2421,6 +2553,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2428,12 +2562,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0103', 'AC Tourist Coach Bus', '/media/photos/bus-white-fuel-station-06.webp', '/media/thumbs/bus-white-fuel-station-06.webp',
   'photo', 'buses', 'exterior', 'portrait',
-  864, 1065, NULL, NULL, false, false,
+  864, 1065, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 68, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2445,6 +2579,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2452,12 +2588,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0104', 'Force Tempo Traveller', '/media/photos/tempo-traveller-rear-synaty-07.webp', '/media/thumbs/tempo-traveller-rear-synaty-07.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  759, 1184, NULL, NULL, false, false,
+  759, 1184, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 69, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2469,6 +2605,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2476,12 +2614,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0105', 'AC Tourist Coach Bus', '/media/photos/bus-white-depot-07.webp', '/media/thumbs/bus-white-depot-07.webp',
   'photo', 'buses', 'exterior', 'landscape',
-  1118, 864, NULL, NULL, false, false,
+  1118, 864, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 70, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2493,6 +2631,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2500,12 +2640,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0106', 'Force Tempo Traveller', '/media/photos/tempo-traveller-night-front-08.webp', '/media/thumbs/tempo-traveller-night-front-08.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  822, 1093, NULL, NULL, false, false,
+  822, 1093, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 71, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2517,6 +2657,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2524,12 +2666,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0107', 'AC Tourist Coach Bus', '/media/photos/bus-white-tourist-front-08.webp', '/media/thumbs/bus-white-tourist-front-08.webp',
   'photo', 'buses', 'exterior', 'portrait',
-  823, 1051, NULL, NULL, false, false,
+  823, 1051, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 72, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2541,6 +2683,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2548,12 +2692,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0108', 'Force Tempo Traveller', '/media/photos/tempo-traveller-night-lights-09.webp', '/media/thumbs/tempo-traveller-night-lights-09.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  927, 1024, NULL, NULL, false, false,
+  927, 1024, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 73, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2565,6 +2709,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2572,12 +2718,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0109', 'AC Sedan', '/media/photos/dzire-silver-coastal-03.webp', '/media/thumbs/dzire-silver-coastal-03.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 78%', 'contain-blur', NULL, NULL, false, false,
   true, 'Shows temporary registration plate T0225KL1369C instead of Shankar Travels plate', 74, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2589,6 +2735,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2596,12 +2744,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0110', 'AC Tourist Coach Bus', '/media/photos/bus-interior-blue-led-01.webp', '/media/thumbs/bus-interior-blue-led-01.webp',
   'photo', 'buses', 'interior', 'landscape',
-  736, 552, NULL, NULL, false, false,
+  736, 552, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 75, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2613,6 +2761,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2620,12 +2770,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0111', 'AC Tourist Coach Bus', '/media/photos/bus-interior-amber-02.webp', '/media/thumbs/bus-interior-amber-02.webp',
   'photo', 'buses', 'interior', 'portrait',
-  736, 929, NULL, NULL, false, false,
+  736, 929, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 76, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2637,6 +2787,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2644,12 +2796,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0112', 'AC Tourist Coach Bus', '/media/photos/bus-interior-aisle-03.webp', '/media/thumbs/bus-interior-aisle-03.webp',
   'photo', 'buses', 'interior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 77, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2661,6 +2813,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2668,12 +2822,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0113', 'AC Tourist Coach Bus', '/media/photos/bus-interior-white-seats-04.webp', '/media/thumbs/bus-interior-white-seats-04.webp',
   'photo', 'buses', 'interior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 78, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2685,6 +2839,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2692,12 +2848,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0114', 'AC Tourist Coach Bus', '/media/photos/bus-interior-grey-seats-05.webp', '/media/thumbs/bus-interior-grey-seats-05.webp',
   'photo', 'buses', 'interior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 79, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2709,6 +2865,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2716,12 +2874,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0115', 'Maruti Suzuki Dzire', '/media/photos/dzire-silver-coastal-04.webp', '/media/thumbs/dzire-silver-coastal-04.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  736, 1308, NULL, NULL, false, false,
+  736, 1308, '50% 78%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 80, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2733,6 +2891,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2740,12 +2900,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0116', 'AC Tourist Coach Bus', '/media/photos/bus-white-night-side-09.webp', '/media/thumbs/bus-white-night-side-09.webp',
   'photo', 'buses', 'exterior', 'landscape',
-  1100, 813, NULL, NULL, false, false,
+  1100, 813, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 81, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2757,6 +2917,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2764,12 +2926,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0117', 'Maruti Suzuki Baleno', '/media/photos/baleno-blue-rear-02.webp', '/media/thumbs/baleno-blue-rear-02.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  864, 1098, NULL, NULL, false, false,
+  864, 1098, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 82, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2781,6 +2943,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2788,12 +2952,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0118', 'AC Tourist Coach Bus', '/media/photos/bus-fleet-night-10.webp', '/media/thumbs/bus-fleet-night-10.webp',
   'photo', 'buses', 'exterior', 'landscape',
-  1184, 864, NULL, NULL, false, false,
+  1184, 864, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 83, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2805,6 +2969,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2812,12 +2978,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0119', 'Audi A4 / A6 Sedan', '/media/photos/audi-white-front-01.webp', '/media/thumbs/audi-white-front-01.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  896, 1043, NULL, NULL, false, false,
+  896, 1043, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 84, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2829,6 +2995,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2836,12 +3004,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0120', 'Toyota Fortuner Legender', '/media/photos/fortuner-legender-white-02.webp', '/media/thumbs/fortuner-legender-white-02.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  768, 1196, NULL, NULL, false, false,
+  768, 1196, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 85, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2853,6 +3021,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2860,12 +3030,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0121', 'Maruti Suzuki Baleno', '/media/photos/baleno-blue-front-03.webp', '/media/thumbs/baleno-blue-front-03.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  864, 1101, NULL, NULL, false, false,
+  864, 1101, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 86, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2877,6 +3047,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2884,12 +3056,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0122', 'Toyota Innova', '/media/photos/innova-white-angle-03.webp', '/media/thumbs/innova-white-angle-03.webp',
   'photo', 'suv-muv', 'exterior', 'landscape',
-  911, 896, NULL, NULL, false, false,
+  911, 896, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 87, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2901,6 +3073,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2908,12 +3082,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0123', 'AC Tourist Coach Bus', '/media/photos/bus-shankar-front-11.webp', '/media/thumbs/bus-shankar-front-11.webp',
   'photo', 'buses', 'exterior', 'portrait',
-  832, 1118, NULL, NULL, false, false,
+  832, 1118, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 88, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2925,6 +3099,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2932,12 +3108,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0124', 'Mahindra Scorpio-N', '/media/photos/scorpio-n-white-hills-01.webp', '/media/thumbs/scorpio-n-white-hills-01.webp',
   'photo', 'suv-muv', 'exterior', 'portrait',
-  864, 1080, NULL, NULL, false, false,
+  864, 1080, '50% 72%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 89, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2949,6 +3125,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2956,12 +3134,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0125', 'AC Tourist Coach Bus', '/media/photos/bus-interior-pink-neon-06.webp', '/media/thumbs/bus-interior-pink-neon-06.webp',
   'photo', 'buses', 'interior', 'landscape',
-  736, 552, NULL, NULL, false, false,
+  736, 552, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 90, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2973,6 +3151,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -2980,12 +3160,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0126', 'Force Urbania', '/media/photos/urbania-grey-profile-03.webp', '/media/thumbs/urbania-grey-profile-03.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'landscape',
-  1024, 907, NULL, NULL, false, false,
+  1024, 907, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 91, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -2997,6 +3177,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3004,12 +3186,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0127', 'Audi A4 / A6 Sedan', '/media/photos/audi-white-angle-02.webp', '/media/thumbs/audi-white-angle-02.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  896, 1030, NULL, NULL, false, false,
+  896, 1030, '50% 72%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 92, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3021,6 +3203,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3028,12 +3212,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0128', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-ambient-09.webp', '/media/thumbs/tempo-traveller-interior-ambient-09.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'landscape',
-  736, 552, NULL, NULL, false, false,
+  736, 552, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 93, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3045,6 +3229,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3052,12 +3238,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0129', 'AC Tourist Coach Bus', '/media/photos/bus-white-gold-stripe-12.webp', '/media/thumbs/bus-white-gold-stripe-12.webp',
   'photo', 'buses', 'exterior', 'landscape',
-  1112, 864, NULL, NULL, false, false,
+  1112, 864, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 94, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3069,6 +3255,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3076,12 +3264,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0130', 'AC Sedan', '/media/photos/maruti-sedan-white-front-02.webp', '/media/thumbs/maruti-sedan-white-front-02.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  768, 1210, NULL, NULL, false, false,
+  768, 1210, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   true, 'Same white Maruti sedan style as WA0036; confirm Dzire vs Ciaz', 95, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3093,6 +3281,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3100,12 +3290,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0131', 'Force Tempo Traveller', '/media/photos/tempo-traveller-white-front-10.webp', '/media/thumbs/tempo-traveller-white-front-10.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  773, 1184, NULL, NULL, false, false,
+  773, 1184, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 96, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3117,6 +3307,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3124,12 +3316,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0132', 'AC Tourist Coach Bus', '/media/photos/bus-white-night-red-13.webp', '/media/thumbs/bus-white-night-red-13.webp',
   'photo', 'buses', 'exterior', 'landscape',
-  1135, 864, NULL, NULL, false, false,
+  1135, 864, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 97, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3141,6 +3333,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3148,12 +3342,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0133', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-luxury-10.webp', '/media/thumbs/tempo-traveller-interior-luxury-10.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 98, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3165,6 +3359,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3172,12 +3368,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0134', 'MUV Leather Cabin Interior', '/media/photos/ertiga-tan-bench-interior-06.webp', '/media/thumbs/ertiga-tan-bench-interior-06.webp',
   'photo', 'cars', 'interior', 'portrait',
-  720, 1280, NULL, NULL, false, false,
+  720, 1280, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   true, 'Tan quilted leather rear bench — appears to be Ertiga/Innova MUV interior; confirm exact vehicle', 99, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3189,6 +3385,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3196,12 +3394,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0135', 'AC Tourist Coach Bus', '/media/photos/bus-interior-night-blue-07.webp', '/media/thumbs/bus-interior-night-blue-07.webp',
   'photo', 'buses', 'interior', 'portrait',
-  736, 981, NULL, NULL, false, false,
+  736, 981, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 100, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3213,6 +3411,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3220,12 +3420,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0137', 'AC Tourist Coach Bus', '/media/photos/bus-interior-night-cabin-08.webp', '/media/thumbs/bus-interior-night-cabin-08.webp',
   'photo', 'buses', 'interior', 'portrait',
-  736, 1308, NULL, NULL, false, false,
+  736, 1308, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 101, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3237,6 +3437,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3244,12 +3446,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0138', 'AC Tourist Coach Bus', '/media/photos/bus-interior-black-recliners-09.webp', '/media/thumbs/bus-interior-black-recliners-09.webp',
   'photo', 'buses', 'interior', 'landscape',
-  736, 552, NULL, NULL, false, false,
+  736, 552, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 102, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3261,6 +3463,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3268,12 +3472,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0139', 'AC Tourist Coach Bus', '/media/photos/bus-interior-lit-steps-10.webp', '/media/thumbs/bus-interior-lit-steps-10.webp',
   'photo', 'buses', 'interior', 'portrait',
-  736, 1104, NULL, NULL, false, false,
+  736, 1104, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 103, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3285,6 +3489,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3292,12 +3498,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0140', 'AC Tourist Coach Bus', '/media/photos/bus-interior-2x2-seating-11.webp', '/media/thumbs/bus-interior-2x2-seating-11.webp',
   'photo', 'buses', 'interior', 'portrait',
-  736, 1354, NULL, NULL, false, false,
+  736, 1354, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 104, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3309,6 +3515,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3316,12 +3524,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0141', 'AC Tourist Coach Bus', '/media/photos/bus-interior-tan-recliners-12.webp', '/media/thumbs/bus-interior-tan-recliners-12.webp',
   'photo', 'buses', 'interior', 'landscape',
-  640, 480, NULL, NULL, false, false,
+  640, 480, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 105, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3333,6 +3541,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3340,12 +3550,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0142', 'AC Tourist Coach Bus', '/media/photos/bus-interior-blue-glow-13.webp', '/media/thumbs/bus-interior-blue-glow-13.webp',
   'photo', 'buses', 'interior', 'portrait',
-  683, 1024, NULL, NULL, false, false,
+  683, 1024, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 106, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3357,6 +3567,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3364,12 +3576,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0143', 'Force Tempo Traveller', '/media/photos/tempo-traveller-rain-front-11.webp', '/media/thumbs/tempo-traveller-rain-front-11.webp',
   'photo', 'tempo-traveller-vans', 'exterior', 'portrait',
-  582, 1280, NULL, NULL, false, false,
+  582, 1280, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 107, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3381,6 +3593,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3388,12 +3602,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0144', 'AC Tourist Coach Bus', '/media/photos/bus-interior-ceiling-art-14.webp', '/media/thumbs/bus-interior-ceiling-art-14.webp',
   'photo', 'buses', 'interior', 'portrait',
-  577, 1280, NULL, NULL, false, false,
+  577, 1280, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 108, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3405,6 +3619,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3412,12 +3628,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0145', 'AC Tourist Coach Bus', '/media/photos/bus-interior-warm-lights-15.webp', '/media/thumbs/bus-interior-warm-lights-15.webp',
   'photo', 'buses', 'interior', 'landscape',
-  1280, 577, NULL, NULL, false, false,
+  1280, 577, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 109, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3429,6 +3645,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3436,12 +3654,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0146', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-leather-interior-01.webp', '/media/thumbs/ertiga-leather-interior-01.webp',
   'photo', 'cars', 'interior', 'portrait',
-  803, 1428, NULL, NULL, false, false,
+  803, 1428, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 110, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3453,6 +3671,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3460,12 +3680,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0147', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-leather-interior-02.webp', '/media/thumbs/ertiga-leather-interior-02.webp',
   'photo', 'cars', 'interior', 'portrait',
-  720, 1280, NULL, NULL, false, false,
+  720, 1280, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 111, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3477,6 +3697,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3484,12 +3706,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0148', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-leather-interior-03.webp', '/media/thumbs/ertiga-leather-interior-03.webp',
   'photo', 'cars', 'interior', 'portrait',
-  720, 1280, NULL, NULL, false, false,
+  720, 1280, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 112, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3501,6 +3723,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3508,12 +3732,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0149', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-leather-door-04.webp', '/media/thumbs/ertiga-leather-door-04.webp',
   'photo', 'cars', 'interior', 'portrait',
-  803, 1428, NULL, NULL, false, false,
+  803, 1428, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 113, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3525,6 +3749,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3532,12 +3758,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0151', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-leather-interior-05.webp', '/media/thumbs/ertiga-leather-interior-05.webp',
   'photo', 'cars', 'interior', 'portrait',
-  720, 1280, NULL, NULL, false, false,
+  720, 1280, '50% 55%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 114, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3549,6 +3775,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3556,12 +3784,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0152', 'Maruti Suzuki Ertiga', '/media/photos/ertiga-white-palms-14.webp', '/media/thumbs/ertiga-white-palms-14.webp',
   'photo', 'cars', 'exterior', 'portrait',
-  1200, 1600, NULL, NULL, false, false,
+  1200, 1600, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 115, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3573,6 +3801,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3580,12 +3810,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0162', 'Mahindra Thar', '/media/photos/thar-black-front-04.webp', '/media/thumbs/thar-black-front-04.webp',
   'photo', 'luxury-premium', 'exterior', 'portrait',
-  720, 1280, NULL, NULL, false, false,
+  720, 1280, '50% 60%', 'contain-blur', NULL, NULL, false, false,
   false, NULL, 116, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3597,6 +3827,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3604,12 +3836,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0163', 'Mahindra Thar', '/media/photos/thar-black-side-05.webp', '/media/thumbs/thar-black-side-05.webp',
   'photo', 'luxury-premium', 'exterior', 'landscape',
-  1599, 899, NULL, NULL, false, false,
+  1599, 899, '50% 58%', 'cover', NULL, NULL, false, false,
   false, NULL, 117, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3621,6 +3853,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3628,12 +3862,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0164', 'Mahindra Thar', '/media/photos/thar-black-wheel-06.webp', '/media/thumbs/thar-black-wheel-06.webp',
   'photo', 'luxury-premium', 'exterior', 'landscape',
-  1280, 720, NULL, NULL, false, false,
+  1280, 720, '50% 60%', 'cover', NULL, NULL, false, false,
   false, NULL, 118, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3645,6 +3879,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3652,12 +3888,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0165', 'Mahindra Thar', '/media/photos/thar-black-rear-angle-07.webp', '/media/thumbs/thar-black-rear-angle-07.webp',
   'photo', 'luxury-premium', 'exterior', 'landscape',
-  1599, 899, NULL, NULL, false, false,
+  1599, 899, '50% 58%', 'cover', NULL, NULL, false, false,
   false, NULL, 119, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3669,6 +3905,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3676,12 +3914,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0166', 'Mahindra Thar', '/media/photos/thar-black-front-angle-08.webp', '/media/thumbs/thar-black-front-angle-08.webp',
   'photo', 'luxury-premium', 'exterior', 'landscape',
-  1280, 720, NULL, NULL, false, false,
+  1280, 720, '50% 58%', 'cover', NULL, NULL, false, false,
   false, NULL, 120, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3693,6 +3931,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,
@@ -3700,12 +3940,12 @@ ON CONFLICT (id) DO UPDATE SET
   is_published = EXCLUDED.is_published;
 INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   'wa0167', 'Force Tempo Traveller', '/media/photos/tempo-traveller-interior-purple-11.webp', '/media/thumbs/tempo-traveller-interior-purple-11.webp',
   'photo', 'tempo-traveller-vans', 'interior', 'landscape',
-  736, 552, NULL, NULL, false, false,
+  736, 552, '50% 55%', 'cover', NULL, NULL, false, false,
   false, NULL, 121, true
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -3717,6 +3957,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,

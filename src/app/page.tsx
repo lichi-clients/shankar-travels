@@ -25,6 +25,7 @@ import { QuickQuoteForm } from "@/components/QuickQuoteForm";
 import { VehicleCard } from "@/components/VehicleCard";
 import { TourCard } from "@/components/TourCard";
 import { ServiceIcon } from "@/components/ServiceIcon";
+import { SmartImage } from "@/components/SmartImage";
 
 export const revalidate = 60;
 
@@ -115,14 +116,14 @@ export default async function HomePage() {
       <section className="relative overflow-hidden bg-navy text-white">
         <div className="absolute inset-0">
           <Image
-            src="/media/photos/fortuner-white-hills-01.webp"
-            alt="Shankar Travels vehicle on misty Eastern Ghats hill road"
+            src="/media/photos/ertiga-white-trees-10.webp"
+            alt="Shankar Travels New 2026 Ertiga in Visakhapatnam"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center opacity-55"
+            className="object-cover object-[50%_62%] opacity-45"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-navy-deep/95 via-navy/85 to-navy/50" />
+          <div className="absolute inset-0 bg-gradient-to-r from-navy-deep/95 via-navy/85 to-navy/55" />
         </div>
 
         <div className="relative mx-auto max-w-7xl px-4 pb-20 pt-12 sm:pb-24 sm:pt-16 lg:py-24">
@@ -171,16 +172,14 @@ export default async function HomePage() {
             {/* Hero Feature Snapshot Card */}
             <div className="hidden lg:col-span-5 lg:block">
               <div className="rounded-3xl border border-white/15 bg-navy-deep/80 p-6 backdrop-blur-md">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-2xl">
-                  <Image
+                <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-navy">
+                  <SmartImage
                     src="/media/photos/ertiga-white-trees-10.webp"
                     alt="New 2026 6+1 Seater Maruti Suzuki Ertiga"
-                    fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 420px"
-                    className="object-cover"
                   />
-                  <span className="absolute bottom-3 left-3 rounded-full bg-araku px-3 py-1 text-xs font-semibold text-white">
+                  <span className="absolute bottom-3 left-3 z-10 rounded-full bg-araku px-3 py-1 text-xs font-semibold text-white">
                     New 2026 Ertiga (6+1) Available
                   </span>
                 </div>
@@ -403,14 +402,13 @@ export default async function HomePage() {
             <Link
               key={src}
               href="/gallery"
-              className="group relative aspect-square overflow-hidden rounded-2xl bg-navy/10"
+              className="group relative aspect-[4/3] overflow-hidden rounded-2xl bg-navy/10"
             >
-              <Image
+              <SmartImage
                 src={src}
                 alt={`Shankar Travels fleet photo ${idx + 1}`}
-                fill
                 sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 180px"
-                className="object-cover transition duration-500 group-hover:scale-105"
+                className="transition duration-500 group-hover:scale-105"
               />
             </Link>
           ))}

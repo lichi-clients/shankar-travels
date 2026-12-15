@@ -221,6 +221,8 @@ CREATE TABLE IF NOT EXISTS public.gallery_items (
   ),
   width int NOT NULL DEFAULT 1200,
   height int NOT NULL DEFAULT 800,
+  focus text NOT NULL DEFAULT '50% 60%',
+  fit text NOT NULL DEFAULT 'cover' CHECK (fit IN ('cover', 'contain-blur')),
   poster text,
   duration_sec int,
   click_to_load boolean NOT NULL DEFAULT false,

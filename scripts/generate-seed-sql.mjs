@@ -164,12 +164,12 @@ for (const p of vehiclePhotos) {
   const viewType = p.view === 'interior' ? 'interior' : 'exterior';
   lines.push(`INSERT INTO public.gallery_items (
   id, title, src, thumb, media_type, category, view_type, orientation,
-  width, height, poster, duration_sec, click_to_load, exclude_from_gallery,
+  width, height, focus, fit, poster, duration_sec, click_to_load, exclude_from_gallery,
   needs_review, review_note, sort_order, is_published
 ) VALUES (
   ${sqlStr(p.id)}, ${sqlStr(p.vehicleName)}, ${sqlStr(p.src)}, ${sqlStr(p.thumb)},
   'photo', ${sqlStr(p.category)}, ${sqlStr(viewType)}, ${sqlStr(p.orientation)},
-  ${p.width}, ${p.height}, NULL, NULL, false, ${sqlBool(p.excludeFromGallery)},
+  ${p.width}, ${p.height}, ${sqlStr(p.focus || '50% 60%')}, ${sqlStr(p.fit || 'cover')}, NULL, NULL, false, ${sqlBool(p.excludeFromGallery)},
   ${sqlBool(p.needsReview)}, ${sqlStr(p.reviewNote)}, ${sortIdx++}, ${sqlBool(!p.excludeFromGallery)}
 )
 ON CONFLICT (id) DO UPDATE SET
@@ -181,6 +181,8 @@ ON CONFLICT (id) DO UPDATE SET
   orientation = EXCLUDED.orientation,
   width = EXCLUDED.width,
   height = EXCLUDED.height,
+  focus = EXCLUDED.focus,
+  fit = EXCLUDED.fit,
   exclude_from_gallery = EXCLUDED.exclude_from_gallery,
   needs_review = EXCLUDED.needs_review,
   review_note = EXCLUDED.review_note,

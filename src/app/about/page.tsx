@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
+import { SmartImage } from "@/components/SmartImage";
 import {
   CheckCircle2,
   MapPin,
@@ -74,14 +74,12 @@ export default async function AboutPage() {
         </div>
 
         <div className="lg:col-span-5">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-border bg-navy/5 shadow-md">
-            <Image
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-border bg-navy/10 shadow-md">
+            <SmartImage
               src="/media/photos/tempo-traveller-red-shankar-04.webp"
               alt="Shankar Travels Force Tempo Traveller in Visakhapatnam"
-              fill
               priority
               sizes="(max-width: 1024px) 100vw, 480px"
-              className="object-cover"
             />
           </div>
         </div>

@@ -20,6 +20,8 @@ const gallerySchema = z.object({
   orientation: z.enum(["landscape", "portrait", "square"]).default("landscape"),
   width: z.number().int().positive().default(1200),
   height: z.number().int().positive().default(800),
+  focus: z.string().trim().max(30).default("50% 60%"),
+  fit: z.enum(["cover", "contain-blur"]).default("cover"),
   poster: z.string().nullable().optional(),
   duration_sec: z.number().int().nullable().optional(),
   click_to_load: z.boolean().default(false),
@@ -58,6 +60,8 @@ export async function POST(req: NextRequest) {
     orientation: g.orientation,
     width: g.width,
     height: g.height,
+    focus: g.focus,
+    fit: g.fit,
     poster: g.poster || null,
     duration_sec: g.duration_sec || null,
     click_to_load: g.click_to_load,
@@ -92,6 +96,8 @@ export async function PATCH(req: NextRequest) {
   const updates: Record<string, unknown> = {};
   if (typeof body.title === "string") updates.title = body.title.trim();
   if (typeof body.category === "string") updates.category = body.category;
+  if (typeof body.focus === "string") updates.focus = body.focus.trim();
+  if (body.fit === "cover" || body.fit === "contain-blur") updates.fit = body.fit;
   if (typeof body.is_published === "boolean")
     updates.is_published = body.is_published;
   if (typeof body.exclude_from_gallery === "boolean")

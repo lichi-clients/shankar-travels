@@ -268,15 +268,36 @@ export async function getGalleryPhotosAsync(): Promise<MediaPhotoEntry[]> {
   if (!supabase) return fallback;
 
   try {
-    const { data, error } = await supabase
+    let { data, error } = await supabase
       .from("gallery_items")
       .select(
-        "id, title, src, thumb, category, view_type, orientation, width, height, exclude_from_gallery, needs_review"
+        "id, title, src, thumb, category, view_type, orientation, width, height, focus, fit, exclude_from_gallery, needs_review"
       )
       .eq("media_type", "photo")
       .eq("is_published", true)
       .eq("exclude_from_gallery", false)
       .order("sort_order", { ascending: true });
+
+    // Graceful fallback if Supabase schema predates the focus/fit columns
+    if (error) {
+      const retry = await supabase
+        .from("gallery_items")
+        .select(
+          "id, title, src, thumb, category, view_type, orientation, width, height, exclude_from_gallery, needs_review"
+        )
+        .eq("media_type", "photo")
+        .eq("is_published", true)
+        .eq("exclude_from_gallery", false)
+        .order("sort_order", { ascending: true });
+      if (!retry.error && retry.data) {
+        data = retry.data.map((r) => ({
+          ...r,
+          focus: "50% 60%",
+          fit: r.orientation === "portrait" ? "contain-blur" : "cover",
+        }));
+        error = null;
+      }
+    }
 
     if (error || !data || data.length === 0) return fallback;
 
@@ -296,6 +317,8 @@ export async function getGalleryPhotosAsync(): Promise<MediaPhotoEntry[]> {
         | "square",
       width: row.width || 1200,
       height: row.height || 800,
+      focus: row.focus || "50% 60%",
+      fit: row.fit === "contain-blur" ? "contain-blur" : "cover",
       useForHero: false,
       excludeFromGallery: false,
       needsReview: Boolean(row.needs_review),
